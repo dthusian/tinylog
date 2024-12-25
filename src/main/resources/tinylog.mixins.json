@@ -6,8 +6,7 @@
   "mixins": [
     "BlockItemMixin",
     "LivingEntityMixin",
-    "ServerPlayerInteractionManagerMixin",
-    "WorldMixin"
+    "ServerPlayerInteractionManagerMixin"
   ],
   "client": [
   ],
