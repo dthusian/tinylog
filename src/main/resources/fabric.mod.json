@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "tinylog",
+  "version": "${version}",
+
+  "name": "tinylog",
+  "description": "",
+  "authors": [],
+  "contact": {},
+
+  "license": "All-Rights-Reserved",
+  "icon": "assets/tinylog/icon.png",
+
+  "environment": "server",
+  "entrypoints": {
+    "main": ["dev.wateralt.mc.tinylog.Tinylog"]
+  },
+
+  "mixins": [
+    "tinylog.mixins.json"
+  ],
+
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "${minecraft_version}"
+  }
+}
