@@ -20,7 +20,8 @@ public record LogEntry(
   double[] dp,
   // Item/block
   String item,
-  String block
+  String block,
+  String extra
 ) {
   private static String datos(double[] a) {
     if(a == null) {

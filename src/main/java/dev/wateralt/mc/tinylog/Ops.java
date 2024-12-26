@@ -6,4 +6,6 @@ public class Ops {
   public static int DAMAGE_ENTITY = 3;
   public static int KILL_ENTITY = 4;
   public static int INTERACT_BLOCK = 5;
+  public static int INV_OPEN = 6;
+  public static int INV_CLOSE = 7;
 }

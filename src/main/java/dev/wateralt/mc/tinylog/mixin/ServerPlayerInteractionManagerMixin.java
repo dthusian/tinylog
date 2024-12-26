@@ -42,7 +42,7 @@ public class ServerPlayerInteractionManagerMixin {
     }
   }
   
-  @Inject(method = "tryBreakBlock", at = @At("RETURN"))
+  @Inject(method = "tryBreakBlock", at = @At("HEAD"))
   public void tryBreakBlock(BlockPos pos, CallbackInfoReturnable<Boolean> cir) {
     TinyLogManager logs = Tinylog.LOGS;
     logs.log(Util.blockEvent(
