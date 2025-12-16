@@ -1,9 +1,6 @@
 package dev.wateralt.mc.tinylog;
 
-import com.fasterxml.jackson.databind.util.ISO8601DateFormat;
-import com.fasterxml.jackson.databind.util.StdDateFormat;
 import com.google.gson.Gson;
-import net.minecraft.util.math.Vec3d;
 
 import java.io.File;
 import java.io.FileWriter;
@@ -11,7 +8,6 @@ import java.io.IOException;
 import java.io.Writer;
 import java.text.DateFormat;
 import java.text.SimpleDateFormat;
-import java.time.LocalTime;
 import java.util.Date;
 import java.util.TimeZone;
 

@@ -8,4 +8,6 @@ public class Ops {
   public static int INTERACT_BLOCK = 5;
   public static int INV_OPEN = 6;
   public static int INV_CLOSE = 7;
+  public static int PLAYER_JOIN = 9;
+  public static int PLAYER_LEAVE = 10;
 }

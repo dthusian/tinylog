@@ -20,7 +20,7 @@ public class LivingEntityMixin {
     LivingEntity that = (LivingEntity) (Object) this;
     if(srcEntity instanceof PlayerEntity) {
       TinyLogManager logs = Tinylog.LOGS;
-      logs.log(Util.entityEvent(
+      logs.log(Util.entityPairEvent(
         logs,
         world,
         Ops.DAMAGE_ENTITY,
@@ -36,9 +36,9 @@ public class LivingEntityMixin {
     LivingEntity that = (LivingEntity) (Object) this;
     if(srcEntity instanceof PlayerEntity) {
       TinyLogManager logs = Tinylog.LOGS;
-      logs.log(Util.entityEvent(
+      logs.log(Util.entityPairEvent(
         logs,
-        that.getWorld(),
+        that.getEntityWorld(),
         Ops.KILL_ENTITY,
         srcEntity,
         that

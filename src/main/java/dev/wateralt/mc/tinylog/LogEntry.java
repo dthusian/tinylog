@@ -7,7 +7,7 @@ public record LogEntry(
   // Timestamp
   String ts,
   // World
-  String world,
+  String w,
   // Operation
   int op,
   // Source entity
